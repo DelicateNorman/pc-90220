@@ -1,0 +1,14 @@
+PC-90220 uses expert review, no platform checker. Local diagnostics only.
+
+$ python3 -B projection.py
+grid 23 bits 160 cases 8 max radius bound 1.5957286183023262e-42
+grid 32 bits 224 cases 8 max radius bound 1.4519027093280223e-61
+16 residual comparisons; 32 wrong derivative/stretching controls
+
+$ python3 -B orders.py
+36 arc traces including 36 moving implicit sections
+9 harmonic isolated-point controls: nonzero directional jet, zero trace
+
+$ python3 -B blocks.py
+9840 strings, 73812 suffixes, 9330 strings at cutoff, 16 off-by-one failures
+3036 mode/grid pairs; 22 invisible despite n>m
